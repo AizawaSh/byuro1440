@@ -38,7 +38,7 @@ Initial Registration failed
 
 На Core-VM выполните:
 ~~~bash
-sudo grep -i "Cannot find IMSI\|User not found\|imsi-999700000000001" /var/log/open5gs/udm.log | tail -20
+sudo tail -5 /var/log/open5gs/udm.log
 ~~~
 
 Ищите строки:
