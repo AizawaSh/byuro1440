@@ -12,7 +12,7 @@
 
 На Core-VM:
 ~~~bash
-bash break_subscriber.sh
+sudo bash break_subscriber.sh
 ~~~
 
 На RAN-VM перезапустите UE:
@@ -69,7 +69,7 @@ sudo tail -5 /var/log/open5gs/udm.log
 
 На Core-VM:
 ~~~bash
-bash fix_subscriber.sh
+sudo bash fix_subscriber.sh
 ~~~
 
 На RAN-VM перезапустите UE:
